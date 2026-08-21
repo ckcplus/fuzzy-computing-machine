@@ -1,0 +1,87 @@
+# Build directories
+build/
+build-*/
+cmake-build-*/
+out/
+
+# Qt generated files
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.moc
+*.qrc.depends
+
+# Object files
+*.obj
+*.o
+*.a
+*.lib
+
+# Executables
+*.exe
+*.dll
+*.so
+*.dylib
+*.app
+
+# Debug / Release artifacts
+Debug/
+Release/
+debug/
+release/
+
+# IDE files
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.autosave
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Qt Creator
+*.autosave
+*.orig
+*.pyc
+
+# VS / VS Code
+.vscode/
+.vs/
+.idea/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.user
+
+# Compiled databases / runtime data
+data.db
+data.db-wal
+data.db-shm
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# ====== 安全：敏感文件 ======
+# API 密钥 / 配置（严禁上传真实密钥）
+.env
+.env.local
+config.ini
+secrets.h
+*.pem
+*.key
+
+# 运行时数据目录
+data/
+
+# Qt Creator 用户配置
+.qtcreator/
+*.txt.user
